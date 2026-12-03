@@ -9,7 +9,7 @@
 
 ### 🧠 About Me
 
-- 🎓 Studying **Computer Engineering and Digital Technology** at **Chulalongkorn University**
+- 🎓 Graduated in **Computer Engineering and Digital Technology** from **Chulalongkorn University** (2026)
 - 🤖 Into **AI language models**, **Machine Learning**, and **Blender**
 - ⚡ Self-proclaimed **Next.js master** — I live in the React ecosystem
 - 🐱 Powered by **cats** and **coffee**
